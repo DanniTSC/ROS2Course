@@ -1,0 +1,16 @@
+# colcon
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# CMake (dacă ai pachete C++)
+*CMakeFiles*/
+CMakeCache.txt
+compile_commands.json
